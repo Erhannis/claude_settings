@@ -1,0 +1,1 @@
+[ -t 0 ] && export CLAUDE_BELL_TTY=$(tty)

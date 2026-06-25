@@ -1,0 +1,43 @@
+{
+  "cleanupPeriodDays": 99999,
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  },
+  "model": "opus",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command",
+            "command": "[ -w \"$CLAUDE_BELL_TTY\" ] && printf '\\a' > \"$CLAUDE_BELL_TTY\"" }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          { "type": "command",
+            "command": "[ -w \"$CLAUDE_BELL_TTY\" ] && printf '\\a' > \"$CLAUDE_BELL_TTY\"" }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          { "type": "command",
+            "command": "[ -w \"$CLAUDE_BELL_TTY\" ] && printf '\\a' > \"$CLAUDE_BELL_TTY\"" }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          { "type": "command",
+            "command": "[ -w \"$CLAUDE_BELL_TTY\" ] && printf '\\a' > \"$CLAUDE_BELL_TTY\"" }
+        ]
+      }
+    ]
+  }
+}
