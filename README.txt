@@ -1,4 +1,4 @@
-settings.json has setting to:
+settings.json has settings to:
 * prevent auto-removal of old claude sessions
 * enable sandbox by default
 * make the interface emit a terminal bell sound when Claude Code finishes a response or asks a question or requires permission.
